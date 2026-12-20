@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CineTV</string>
+    <string name="tagline">Todo el entretenimiento en un solo lugar</string>
+    <string name="enter">ENTRAR</string>
+    <string name="exit">SALIR</string>
+    <string name="resume_last">SEGUIR VIENDO: %1$s</string>
+    <string name="home">INICIO</string>
+    <string name="catalog_title">Cine libre</string>
+    <string name="catalog_note">Fuente: Internet Archive · Dominio público y licencias abiertas</string>
+    <string name="loading">Cargando…</string>
+    <string name="retry">REINTENTAR</string>
+    <string name="back">VOLVER</string>
+    <string name="error_offline">No hay conexión a Internet. Revisa la red del Fire TV.</string>
+    <string name="error_load">No se pudo cargar la película. Inténtalo de nuevo.</string>
+    <string name="error_playback">No se pudo reproducir el video en este dispositivo.</string>
+    <string name="press_back_exit">Presiona Atrás otra vez para salir</string>
+    <string name="press_back_stop">Presiona Atrás otra vez para volver al catálogo</string>
+</resources>

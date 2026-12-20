@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Isotipo original: pantalla con perforaciones de película y símbolo de reproducción. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:fillColor="#8055FF"
+        android:pathData="M20,12H76Q88,12 88,24V72Q88,84 76,84H20Q8,84 8,72V24Q8,12 20,12Z" />
+    <path android:fillColor="#080808"
+        android:pathData="M18,20h9v7h-9zM35,20h9v7h-9zM52,20h9v7h-9zM69,20h9v7h-9zM18,69h9v7h-9zM35,69h9v7h-9zM52,69h9v7h-9zM69,69h9v7h-9z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M38,34L66,48L38,62Z" />
+</vector>

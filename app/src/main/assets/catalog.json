@@ -1,0 +1,9 @@
+[
+  {"id": "Sintel", "title": "Sintel", "year": 2010, "license": "CC BY 3.0", "credit": "Blender Foundation"},
+  {"id": "BigBuckBunny_124", "title": "Big Buck Bunny", "year": 2008, "license": "CC BY 3.0", "credit": "Blender Foundation"},
+  {"id": "ElephantsDream", "title": "Elephants Dream", "year": 2006, "license": "CC BY 3.0 US", "credit": "Blender Foundation / Netherlands Media Art Institute"},
+  {"id": "TheGeneral1926", "title": "The General", "year": 1926, "license": "Dominio público*", "credit": "Buster Keaton y Clyde Bruckman"},
+  {"id": "nosferatu-1922_202504", "title": "Nosferatu", "year": 1922, "license": "Dominio público*", "credit": "F. W. Murnau"},
+  {"id": "his_girl_friday", "title": "His Girl Friday", "year": 1940, "license": "Dominio público*", "credit": "Howard Hawks"},
+  {"id": "night-of-the-living-dead-1968_202312", "title": "Night of the Living Dead", "year": 1968, "license": "Dominio público*", "credit": "George A. Romero"}
+]

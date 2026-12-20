@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo negro con dos haces de proyector violetas muy tenues. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="960dp"
+    android:height="540dp"
+    android:viewportWidth="960"
+    android:viewportHeight="540">
+    <path android:fillColor="#080808" android:pathData="M0,0H960V540H0Z" />
+    <path android:fillColor="#128055FF" android:pathData="M0,0L520,540H260Z" />
+    <path android:fillColor="#0C8055FF" android:pathData="M960,0L700,540H440Z" />
+    <path android:fillColor="#0AFFFFFF"
+        android:pathData="M0,510h24v14H0zM48,510h24v14H48zM96,510h24v14H96zM144,510h24v14h-24zM192,510h24v14h-24zM240,510h24v14h-24zM288,510h24v14h-24zM336,510h24v14h-24zM384,510h24v14h-24zM432,510h24v14h-24zM480,510h24v14h-24zM528,510h24v14h-24zM576,510h24v14h-24zM624,510h24v14h-24zM672,510h24v14h-24zM720,510h24v14h-24zM768,510h24v14h-24zM816,510h24v14h-24zM864,510h24v14h-24zM912,510h24v14h-24z" />
+</vector>
